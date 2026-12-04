@@ -12,7 +12,7 @@ interface PricingPlan {
 const plans: PricingPlan[] = [
   {
     name: "3-Year Protection Plan",
-    price: "359.99",
+    price: "479.99",
     caption: "Billed terms complete upfront",
     moduleLabel: "Core Threat Defense Module",
     features: [
@@ -30,7 +30,7 @@ const plans: PricingPlan[] = [
   },
   {
     name: "5-Year Protection Plan",
-    price: "469.99",
+    price: "639.99",
     caption: "Optimal long-term commercial value",
     moduleLabel: "Everything in the 3-Year Plan, plus:",
     recommended: true,
@@ -47,7 +47,7 @@ const plans: PricingPlan[] = [
   },
   {
     name: "Life Time Access",
-    price: "599.99",
+    price: "719.99",
     caption: "Continuous hardware lifespan deployment",
     moduleLabel: "Everything in the 5-Year Plan, plus:",
     features: [
